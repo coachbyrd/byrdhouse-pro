@@ -1,0 +1,10 @@
+{
+  "buildCommand": "node scripts/check.js",
+  "outputDirectory": "public",
+  "rewrites": [
+    {
+      "source": "/((?!api/|system-prompt\\.js).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
