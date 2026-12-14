@@ -4,10 +4,12 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "pages:dev": "npx wrangler pages dev public"
+    "build": "node scripts/check.js"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "dependencies": {
-    "express": "^4.18.2",
-    "node-fetch": "^2.6.9"
+    "express": "^4.18.2"
   }
 }
